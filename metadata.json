@@ -1,0 +1,9 @@
+
+{
+  "name": "FocusVerse - Virtual Study Environment",
+  "description": "A focused solo-study environment featuring a Pomodoro timer, high-quality ambient audio, and dynamic background visuals to enhance productivity.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
